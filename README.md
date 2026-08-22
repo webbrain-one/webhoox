@@ -1,3 +1,5 @@
+
+
 # Webhoox
 
 Webhoox makes it easy to deal with inbound webhooks by using an adapter-based approach, saving you time.
@@ -31,6 +33,8 @@ def deps do
 end
 ```
 
+After adding the dependency, run `mix deps.get`.
+
 ## Configuration
 
 Example configuration for Standard Webhook with the Plug router:
@@ -60,4 +64,3 @@ Example Processor:
 ```
 
 Documentation can be found at [https://hex.pm/packages/webhoox](https://hex.pm/packages/webhoox).
-
