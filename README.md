@@ -15,6 +15,7 @@ Webhoox aims to support the [Standard Webhooks](https://www.standardwebhooks.com
 - [Hasura](./lib/webhoox/adapters/hasura.ex)
 - [s3](./lib/webhoox/adapters/s3.ex)
 - [Parsio](./lib/webhoox/adapters/parsio.ex)
+- [Hook0](./lib/webhoox/adapters/hook0.ex)
 
 You can implement your own adapter by following the existing adapters as an example. Pull requests for new adapters welcome!
 
